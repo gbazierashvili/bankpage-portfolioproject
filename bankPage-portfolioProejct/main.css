@@ -1,0 +1,332 @@
+*{
+    text-decoration: none;
+    
+}
+html, body {
+  overflow-x: hidden;
+  overflow-y: auto;   
+  margin: 0;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+:root {
+  --blue: rgb(0,173,238);
+}
+
+/*--------------header css--------------------*/
+header{
+    width: 100%;
+    border-bottom: 1px solid rgb(200, 204, 206);
+    border-top: 1px solid rgb(200, 204, 206);
+    background-color: white;
+    display:grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+
+
+    
+}
+nav{
+    display: flex;
+}
+nav>a{
+    margin-top: 2%;
+    margin-left: 5.7%;
+    transition: 0.5s;
+    color: rgb(25,23,25);
+    font-weight: 900;
+    font-size: 1.2rem;
+    
+}
+nav>a:hover{
+    color: var(--blue);
+}
+.logo{
+    width: 100%;
+    max-width: 80px;
+    margin-left:13% ;
+}
+.profile{
+    display: flex; 
+    align-items: center;
+}
+.addcard{
+    border: 0.25px solid rgba(0,0,0,0.2);
+    width: fit-content;
+    justify-self: start;
+    padding: 4%;
+    color: black;
+    border-radius: 8px;
+    cursor: pointer;
+    color: var(--blue);
+    transition: 0.2s;
+}
+.addcard:hover{
+    transform: scale(1.02);
+}
+.blueh6{
+    margin-right: 10px;
+    color: var(--blue);
+    font-size: 0.7rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h5{
+    color: gray;
+    font-size: 0.78rem;
+}
+.main-container{
+    display: grid;
+    grid-template-columns:4fr 3fr 3fr;
+    gap: 2%;
+    justify-items: center;
+}
+/*-----------moneyspent css----------*/
+.moneyspent-section{
+    box-shadow: 0 0 50px white;
+    background-color: white;
+    height:100%;
+    width: 100%;
+}
+.progress-container {
+  width: 80%;
+  background-color: #e0e0e0;
+  border-radius: 25px;
+  overflow: hidden;
+  height: 4%;
+  margin-top: 2%;
+  margin-left: 15%;
+  transition: 0.2s;
+
+}
+.progress-container:hover{
+    height: 4.5%;
+    width: 83%;
+}
+.moneyspent-type{
+    display: flex;
+    margin-left: 15%;
+    align-items: center;
+    font-size: 1rem;
+}
+.progress-bar {
+  height: 100%;
+  background-color: var(--blue);
+  width: 0;
+}
+.progress-bar1 {
+  height: 100%;
+  background-color: rgb(237,140,57);
+  width: 0;
+}
+.progress-bar2 {
+  height: 100%;
+  background-color: rgb(99,57,237);
+  width: 0;
+}
+.progress-bar3 {
+  height: 100%;
+  background-color: rgb(9,150,145);
+  width: 0;
+}
+.progress-bar4 {
+  height: 100%;
+  background-color: rgb(234,76,94);
+  width: 0;
+}
+.progress-text {
+  font-size: 0.9rem;
+  padding: 10px;
+  color: white;
+}
+/*--------------cardsection css----------------*/
+.cards-section{
+    margin-left:5%;
+    place-items: center;
+    margin-top: 5%;
+    border-right: 1px solid rgb(200, 204, 206);
+    margin: 0 auto;
+    
+}
+.card-information{
+    width: 260px;
+    height: 160px;
+    background-color:RGB(225, 225, 225);
+    border-radius: 10%;
+    display: flex;
+    align-items: left;
+    filter: blur(3px);
+    transition: 0.5s;
+    box-shadow: 0px 0px 30px RGB(225, 225, 225) ;
+}
+#card-information:target {
+    filter: blur(0px);
+}
+.card1{
+    max-width: 230px;
+    width: 100%;
+}
+.card1:hover{
+    transform: scale(1.03);
+}
+.card-information1st{
+    padding: 7%;
+    margin-top: 0;
+}
+.card-information2st{
+    padding: 5%;
+}
+.cardinfoh6{
+    margin-top: 0;
+    color: grey;
+}
+/*-----------profilesection css-----------*/
+.profilesection{
+    place-items: center;
+    margin-top: 8%;
+    margin: 0 auto;
+}
+.sendrecive{
+    display: flex;
+    justify-content: space-between;
+    width: 200px;
+}
+.send{
+    border: 1px solid black;
+    border-radius: 25%;
+    font-size: 0.5rem;
+    padding-left: 8%;
+    padding-right: 8%;
+    color: white;
+    background-color: rgb(29,32,41);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.recive{
+    border:1px solid black;
+    border-radius: 25%;
+    font-size: 0.5rem;
+    padding-left: 10%;
+    padding-right:10%;
+    color: white;
+    background-color: rgb(29,32,41);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profilesection>h2{
+    color: rgb(29,31,42);
+    font-weight: 900;
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 10%;
+    font-size: 1.1rem;
+}
+.quicktransfer-imgs{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 0;
+    margin-top: 2%;
+}
+.quicklogos{
+    max-width: 75px;
+    width: 100%;
+    cursor: pointer;
+}
+/*-----------for transaction page---------------*/
+.main-div{
+    display: grid;
+    grid-template-rows: repeat(auto,1fr);
+}
+.transaction-details{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin-left: 6%;
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 2%;
+   
+}
+.transaction{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-left: 6%;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    justify-content: center;
+    color: gray;
+    font-size: 0.7rem;
+}
+
+.for-transaction-icons{
+    display: flex;
+    align-items: center;
+    max-width: 800px;
+    width: 100%;
+    color: gray;
+    font-size: 1rem;
+}
+/*-----resposivnes---------*/
+@media (max-width: 768px) {
+    html {
+    font-size: 2vw;
+   }
+   .logo{
+    width: 20px;
+   }
+   header{
+    grid-template-columns: repeat(4,1fr);
+   }
+    .main-container{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 2%;}
+    .sendrecive{
+        width: 100px;
+        margin-top: 0;
+    }
+    .card1{
+        width: 150px;
+    }
+    .card-information{
+        width: 150px;
+        height: auto;
+    }
+    .profilesection>h2{
+        margin-top: 0;
+    }
+    .cards-section{
+        border-right: 0;
+    }
+    .quicklogos{
+        width: 30px;
+    }
+    .for-transaction-icons{
+        font-size: 1.7rem;
+    }
+    h5{
+        font-size: 1.4rem;
+    }
+    header>h5{
+        font-size: 0.9rem;
+        color: white;
+    }
+    .transaction{
+        font-size: 1rem;
+    }
+    .progress-container{
+        margin-left: 6%;
+    }
+    .moneyspent-type{
+        margin-left: 6%;
+    }
+    .profilesection{
+        margin-top: 10%;
+    }
+} 
+
+

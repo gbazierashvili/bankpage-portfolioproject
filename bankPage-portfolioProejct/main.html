@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Bank</title>
+</head>
+<body>
+    <header>
+        <a href="main.html">
+            <img class="logo" src="photos/banklogo.jpg">
+        </a>
+        <h5 style="margin-left:50%;">თქვენი ბარათები</h5>
+        <div class="addcard">
+            <h7>დამატება</h7>
+            <i class="fa-solid fa-plus" style="color: #74C0FC;"></i>
+        </div>
+        <div class="profile">
+            <h6 class="blueh6">გიორგი ბაზიერაშვილი</h6>
+            <i class="fa-regular fa-user fa-2xl" style="color: #74C0FC; "></i>   
+        </div>
+    </header>
+    <nav>
+        <a href="#">მთავარი</a>
+        <a href="transactions.html">ტრანზაქციები</a>
+
+    </nav>
+    <div class="main-container">
+        <div class="moneyspent-section">
+            <div class="moneyspent-type">
+                <h5>მთლიანად დახარჯული თანხა - 599.2 ლარი</h5>
+                <i class="fa-solid fa-circle" style="color: #74C0FC;"></i>
+            </div>   
+            <div class="progress-container">
+                <div class="progress-bar" style="width: 20%;">
+                    <span class="progress-text">20%</span>
+                </div>
+            </div>
+            <div class="moneyspent-type">
+                <h5>კომონალური გადახდები- 61.3 ლარი</h5>
+                <i class="fa-solid fa-lightbulb" style="color:rgb(237,140,57);"></i>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar1" style="width: 10.2%;">
+                    <span class="progress-text">10.2%</span>
+                </div>
+            </div>
+            <div class="moneyspent-type">
+                <h5>თანხის განაღდება - 346.7 ლარი</h5>
+                <i class="fa-solid fa-money-bill" style="color:rgb(99,57,237);"></i>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar2" style="width: 57.9%;">
+                    <span class="progress-text">57.9%</span>
+                </div>
+            </div>
+            <div class="moneyspent-type">
+                <h5>გართობა - 120,4 ლარი</h5>
+                <i class="fa-solid fa-face-smile" style="color:rgb(9,150,145)"></i>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar3" style="width: 20.1%;">
+                    <span class="progress-text">20.1%</span>
+                </div>
+            </div>
+            <div class="moneyspent-type">
+                <h5>საოჯახო ხარჯი - 70.8 ლარი</h5>
+                <i class="fa-solid fa-lightbulb" style="color:rgb(237,140,57);"></i>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar4" style="width: 11.8%">
+                    <span class="progress-text">11.8%</span>
+                </div>
+            </div>
+        </div>
+        <div class="cards-section">
+            <div class="cardsclass">
+                <img class="card1" src="photos/cards.svg" alt="cardimage">
+            </div>
+            <h5 style="margin-top: 0;">ბარათის ინფორმაცია</h5>
+            <a href="#">
+                <i class="fa-solid fa-eye-slash" style="color: #74C0FC;"></i>
+            </a>
+            <a href="#card-information">
+                <i class="fa-solid fa-eye" style="color: #74C0FC;"></i>
+            </a>
+            <div id="card-information" class="card-information">
+                <div class="card-information1st">
+                    <h7>სახელი</h7>
+                    <h6 class="cardinfoh6">გიორგი ბაზიერაშვილი</h6>
+                    <h7>CVV</h7>
+                    <h6 class="cardinfoh6">****</h6>
+                </div>
+                <div class="card-information2st">
+                    <h7>ნომერი</h7>
+                    <h6 class="cardinfoh6">**** **** **** 7383</h6>
+                    <h7>ვადა</h7>
+                    <h6 class="cardinfoh6">05/26</h6>
+                </div>
+            </div>
+        </div>
+        <div class="profilesection">
+            <h2 style="margin-top: 0;">ბალანსი:6256.70 ლარი</h2>
+            <div class="sendrecive">
+                <div class="send">
+                    <h2>გაგზავნა</h2>
+                    <i class="fa-solid fa-paper-plane" style="color: #74C0FC;"></i>
+                </div>
+                <div class="recive">
+                    <h2>მიღება</h2>
+                    <i class="fa-solid fa-paper-plane fa-rotate-180" style="color: #74C0FC;"></i>
+                </div>
+            </div>
+            <h2>სწრაფი გაგზავნა</h2>
+            <div class="quicktransfer-imgs">
+                <img class="quicklogos" src="photos/bitmoji.png">
+                <img class="quicklogos" src="photos/bitmoji1.jpg">
+                <img class="quicklogos" src="photos/bitmoji2.jpg">
+                <img class="quicklogos" src="photos/bitmoji3.jpg">
+                <img class="quicklogos" src="photos/bitmoji4.jpg">
+
+            </div>
+        </div>
+    </div>  
+</body>
+</html>
